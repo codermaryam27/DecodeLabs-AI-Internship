@@ -1,0 +1,21 @@
+skill,job_role,tools,platforms,salary_range
+python,AI/ML Engineer,Python;TensorFlow;PyTorch;Scikit-learn,Google Cloud;AWS;Azure,80k-150k
+machine learning,AI/ML Engineer,Python;Scikit-learn;XGBoost;Keras,AWS SageMaker;Google Colab,80k-150k
+deep learning,AI/ML Engineer,TensorFlow;PyTorch;Keras;CUDA,Google Colab;Azure ML,90k-160k
+data analysis,Data Analyst,Python;Pandas;Excel;SQL;Tableau,Google Sheets;Power BI,55k-100k
+sql,Data Analyst,SQL;MySQL;PostgreSQL;Excel,Tableau;Power BI;Metabase,55k-100k
+statistics,Data Scientist,Python;R;SPSS;Jupyter,Google Colab;RStudio,70k-130k
+nlp,NLP Engineer,Python;HuggingFace;NLTK;SpaCy,AWS;Google Cloud,85k-155k
+computer vision,Computer Vision Engineer,Python;OpenCV;TensorFlow;YOLO,NVIDIA;Google Cloud,85k-155k
+web development,Full Stack Developer,HTML;CSS;JavaScript;React;Node.js,Vercel;Netlify;Heroku,60k-120k
+javascript,Frontend Developer,JavaScript;React;Vue.js;TypeScript,Vercel;Netlify,55k-110k
+react,Frontend Developer,React;JavaScript;TypeScript;Tailwind CSS,Vercel;Netlify,60k-115k
+ui/ux design,UI/UX Designer,Figma;Adobe XD;Sketch;InVision,Figma Community;Zeroheight,50k-100k
+figma,UI/UX Designer,Figma;Prototyping;Wireframing;Design Systems,Figma;Adobe CC,50k-100k
+backend development,Backend Developer,Python;Node.js;Django;FastAPI,AWS;Railway;Heroku,65k-125k
+django,Backend Developer,Python;Django;REST API;PostgreSQL,Heroku;AWS;Railway,65k-120k
+cloud computing,Cloud Engineer,AWS;Azure;Google Cloud;Terraform,AWS;Azure;GCP,80k-145k
+devops,DevOps Engineer,Docker;Kubernetes;CI/CD;Linux;Git,AWS;Azure;GitHub Actions,75k-140k
+cybersecurity,Cybersecurity Analyst,Kali Linux;Wireshark;Python;Metasploit,AWS;Azure,70k-135k
+blockchain,Blockchain Developer,Solidity;Web3.js;Ethereum;Python,Ethereum;Polygon,80k-160k
+mobile development,Mobile App Developer,Flutter;React Native;Dart;Swift,Google Play;App Store,65k-125k
